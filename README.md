@@ -49,9 +49,11 @@ App Information
 
 LORD CALCULATOR
 
+Precision in every calculation.
+
 ---
 
-Precision in every calculation.
+
 <div align="center">
 
 **— LORD P.**
