@@ -1,6 +1,10 @@
-Σ LORD CALCULATOR
+<div align="center">
 
-Built with purpose. Defined by precision. — LORD P. ⚡
+# Σ LORD CALCULATOR
+
+### Built with purpose. Defined by precision. — LORD P. ⚡
+
+</div>
 
 A minimal, powerful Android calculator designed with precision and simplicity in mind.
 
