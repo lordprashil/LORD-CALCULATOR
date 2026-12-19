@@ -56,6 +56,6 @@ Precision in every calculation.
 
 <div align="center">
 
-**— LORD P.**
+**— LORD P**
 
 </div>
