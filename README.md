@@ -37,12 +37,13 @@ Installation
 
 App Information
 
-Detail| Information
-App Name| LORD CALCULATOR
-Package| "com.lord.calculator"
-Version| 1.0
-Platform| Android
-Developer| LORD P.
+| Detail | Information |
+|:---|:---|
+| App Name | LORD CALCULATOR |
+| Package | `com.lord.calculator` |
+| Version | 1.0 |
+| Platform | Android |
+| Developer | LORD P. |
 
 ---
 
